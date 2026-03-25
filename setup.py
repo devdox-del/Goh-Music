@@ -13,6 +13,7 @@ setup(
     install_requires=[
         "pydub>=0.25.1",
         "numpy>=1.21.0",
+        "imageio-ffmpeg>=0.4.8",
     ],
     python_requires=">=3.7",
     classifiers=[
