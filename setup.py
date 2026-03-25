@@ -1,12 +1,15 @@
 from setuptools import setup, find_packages
 
+with open("README.md", encoding="utf-8") as f:
+    long_description = f.read()
+
 setup(
     name="goh-music",
-    version="0.1.0-beta",
+    version="0.1.0",
     author="devdox-del",
     author_email="warek2508@gmail.com",
     description="Music effects library with 3 built-in effects",
-    long_description=open("README.md").read(),
+    long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://github.com/devdox-del/Goh-Music",
     packages=find_packages(),
