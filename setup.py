@@ -5,10 +5,10 @@ with open("README.md", encoding="utf-8") as f:
 
 setup(
     name="goh-music",
-    version="0.1.0",
+    version="0.2.0",
     author="devdox-del",
     author_email="warek2508@gmail.com",
-    description="Music effects library with 3 built-in effects",
+    description="Music effects library with 3 built-in effects + developer tools",
     long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://github.com/devdox-del/Goh-Music",
